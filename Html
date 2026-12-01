@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actu du Faso | Burkina, Afrique & Monde</title>
+<meta name="description" content="Actu du Faso : actualités du Burkina Faso, d'Afrique et du monde.">
+<style>
+:root{--blue:#0759a8;--deep:#082b49;--gold:#f4b400;--bg:#f4f7fb;--ink:#142333;--muted:#627286}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,var(--deep),var(--blue));color:white;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;border-radius:12px;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-weight:900;font-size:22px}.brand h1{margin:0;font-size:25px;letter-spacing:.4px}.brand p{margin:4px 0 0;color:#d8e8fa;font-size:13px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:700;font-size:14px}
+main{max-width:1120px;margin:auto;padding:24px 18px}.ticker{background:#fff;border-left:5px solid var(--gold);padding:13px 16px;border-radius:8px;margin-bottom:22px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:20px}.feature{background:linear-gradient(135deg,#0c477c,#1678c8);color:white;border-radius:16px;padding:30px;min-height:280px;display:flex;flex-direction:column;justify-content:end}.feature .tag{background:var(--gold);color:#172536;padding:6px 10px;border-radius:20px;font-weight:bold;font-size:12px;width:max-content}.feature h2{font-size:32px;margin:15px 0 10px}.feature p{line-height:1.6;color:#e5f1ff}.side{display:grid;gap:16px}.side article{background:white;border-radius:12px;padding:18px;border:1px solid #e4eaf1}.side h3{margin:8px 0;font-size:18px}.side p{margin:0;color:var(--muted);line-height:1.5}.section-title{display:flex;align-items:center;justify-content:space-between;margin:30px 0 15px;border-bottom:2px solid #dce5ef;padding-bottom:10px}.section-title h2{margin:0;color:var(--deep)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e4eaf1;border-radius:12px;overflow:hidden}.thumb{height:145px;background:linear-gradient(135deg,#b7d7f5,#e8f3fc);display:grid;place-items:center;color:var(--blue);font-weight:800;font-size:28px}.card-content{padding:17px}.label{color:var(--blue);font-weight:bold;text-transform:uppercase;font-size:11px;letter-spacing:.7px}.card h3{font-size:18px;line-height:1.35;margin:8px 0}.card p{font-size:14px;color:var(--muted);line-height:1.55}.date{font-size:12px;color:#7b8999}.about{background:var(--deep);color:white;border-radius:14px;padding:25px;margin-top:30px}.about p{line-height:1.6;color:#dce9f5}.about a{color:#ffdc69}.footer{background:#071f35;color:#d5e1ec;padding:25px 5%;margin-top:35px;text-align:center}.footer a{color:white}.note{font-size:12px;color:#728094;margin-top:14px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.feature h2{font-size:27px}}
+@media(max-width:560px){header{padding:18px 5%}.brand h1{font-size:21px}nav{gap:12px}.grid{grid-template-columns:1fr}.feature{min-height:240px;padding:22px}.feature h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">AF</div><div><h1>ACTU DU FASO</h1><p>Le Burkina Faso • L’Afrique • Le monde</p></div></div>
+  <nav><a href="#burkina">Burkina</a><a href="#afrique">Afrique</a><a href="#monde">Monde</a><a href="#sport">Sport</a><a href="#apropos">À propos</a></nav>
+</header>
+<main>
+  <div class="ticker"><strong>INFO :</strong> Bienvenue sur Actu du Faso — votre espace d'information. Les exemples ci-dessous sont des maquettes, pas des nouvelles vérifiées.</div>
+  <section class="hero">
+    <div class="feature"><span class="tag">À LA UNE • MAQUETTE</span><h2>Suivez l'actualité autrement avec Actu du Faso</h2><p>Une plateforme pour découvrir, comprendre et suivre les événements au Burkina Faso, en Afrique et dans le monde.</p></div>
+    <div class="side">
+      <article><span class="label">BURKINA FASO</span><h3>Les informations locales au cœur de notre couverture</h3><p>Économie, société, culture, éducation et initiatives citoyennes.</p></article>
+      <article><span class="label">AFRIQUE & MONDE</span><h3>Comprendre les grands événements</h3><p>Des résumés clairs et des sources fiables pour suivre l'actualité.</p></article>
+    </div>
+  </section>
+  <section id="burkina"><div class="section-title"><h2>🇧🇫 Burkina Faso</h2></div><div class="grid">
+    <article class="card"><div class="thumb">BF</div><div class="card-content"><span class="label">SOCIÉTÉ</span><h3>Les initiatives locales à découvrir</h3><p>Un espace destiné aux reportages sur les projets et les communautés.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">ÉCO</div><div class="card-content"><span class="label">ÉCONOMIE</span><h3>Entreprises et innovation</h3><p>Présentation des idées, activités et innovations qui font bouger le pays.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">EDU</div><div class="card-content"><span class="label">ÉDUCATION</span><h3>Éducation et vie scolaire</h3><p>Actualités, conseils et initiatives autour de l'éducation.</p><span class="date">Article de démonstration</span></div></article>
+  </div></section>
+  <section id="afrique"><div class="section-title"><h2>🌍 Actualités africaines</h2></div><div class="grid">
+    <article class="card"><div class="thumb">AFR</div><div class="card-content"><span class="label">AFRIQUE</span><h3>Les nouvelles du continent</h3><p>Un espace pour les actualités politiques, économiques, sociales et culturelles.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">CUL</div><div class="card-content"><span class="label">CULTURE</span><h3>Culture et talents africains</h3><p>Musique, cinéma, arts, traditions et nouvelles générations de créateurs.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">TEC</div><div class="card-content"><span class="label">TECHNOLOGIE</span><h3>Innovation sur le continent</h3><p>Suivez les idées et projets technologiques d'Afrique.</p><span class="date">Article de démonstration</span></div></article>
+  </div></section>
+  <section id="monde"><div class="section-title"><h2>🌐 Actualités du monde</h2></div><div class="grid">
+    <article class="card"><div class="thumb">INT</div><div class="card-content"><span class="label">INTERNATIONAL</span><h3>Les événements internationaux</h3><p>Une rubrique dédiée aux événements et enjeux mondiaux.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">SCI</div><div class="card-content"><span class="label">SCIENCE</span><h3>Découvertes et recherche</h3><p>Des explications accessibles sur les découvertes scientifiques.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">ENV</div><div class="card-content"><span class="label">ENVIRONNEMENT</span><h3>Notre planète en actualité</h3><p>Climat, environnement, ressources et initiatives durables.</p><span class="date">Article de démonstration</span></div></article>
+  </div></section>
+  <section id="sport"><div class="section-title"><h2>⚽ Sport</h2></div><div class="grid">
+    <article class="card"><div class="thumb">⚽</div><div class="card-content"><span class="label">FOOTBALL</span><h3>Résultats, analyses et interviews</h3><p>Une rubrique pour suivre les sports et les sportifs du Burkina et d'ailleurs.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">🏆</div><div class="card-content"><span class="label">COMPÉTITIONS</span><h3>Les rendez-vous sportifs</h3><p>Couvertures des compétitions, calendriers et faits marquants.</p><span class="date">Article de démonstration</span></div></article>
+    <article class="card"><div class="thumb">🎙</div><div class="card-content"><span class="label">INTERVIEW</span><h3>Paroles de sportifs</h3><p>Portraits et entretiens avec les acteurs du sport.</p><span class="date">Article de démonstration</span></div></article>
+  </div></section>
+  <section class="about" id="apropos"><h2>À propos d'Actu du Faso</h2><p>Actu du Faso est un projet de média numérique qui ambitionne de partager des informations sur le Burkina Faso, l'Afrique et le monde. Avant publication, les informations doivent être vérifiées et les sources clairement indiquées.</p><p><strong>Contact :</strong> ajoute ici ton adresse e-mail ou ton WhatsApp professionnel.</p></section>
+  <p class="note">Cette version est une maquette statique. Elle ne publie pas automatiquement des articles et ne contient pas de fil d'actualité en temps réel.</p>
+</main>
+<footer class="footer"><strong>ACTU DU FASO</strong><p>Informer • Comprendre • Partager</p><p>© 2026 Actu du Faso — Maquette du site</p></footer>
+</body>
+</html>
